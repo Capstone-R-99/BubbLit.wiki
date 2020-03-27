@@ -21,5 +21,5 @@ package.json에 다음과 같이 라이브러리들이 표시되는데, file:로
 3. 실행하기
 Hello react! 가 뜨면 성공.
 여러분들이 할 만한 삽질은 내가 다 했음.
-폴더 이름이 bubblechat에서 bubbleling으로 바뀌었으니까 기존 코드 가져올 때 유의할 것. 새 술은 새 부대에...
+폴더 이름이 bubblechat에서 bubbleling으로 바뀌었으니까 기존 코드 가져올 때 유의할 것. 새 술은 새 부대에 담자.
 
