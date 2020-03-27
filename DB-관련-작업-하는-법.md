@@ -1,5 +1,3 @@
-## Writer : @pula39
-
 DB관련 작업은 다음이 동시에 이루어져야 한다.
 
 1. DB 스키마를 정의한다.
@@ -55,3 +53,5 @@ delete_records_table_timestamp_column
 ### 참고
 치트시트
 https://devhints.io/phoenix-migrations
+
+## Writer : @pula39
