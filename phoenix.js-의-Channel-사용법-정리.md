@@ -33,7 +33,7 @@ channel(topic: string, params: (Object | function), socket: Socket)
 
 * params: 여기다가 방에 대한 설정(인원수 제한, 작성자) 등에 대한 값을 object 형태(아마 json 형태가 가장 적절할 것)나 function 형태로 넣는 식으로 활용할 수 있을 것이다.
 
-* socket: 여기는 지금까지 안 썼고, 앞으로도 웬만하면 안 써도 될 것이다. socket.js에서
+* socket: socket.js에서
 
 `let socket = new Socket("/socket", { params: { token: window.userToken } })`
 
