@@ -52,7 +52,7 @@ channel.leave().receive("ok", () => alert("left!"))
 말 그대로 채널 입장과 퇴장이다. join()이나 leave()를 통해 Push라는 형태의 객체를 반환한다.
 이 Push라는 객체가 인스턴스 메소드로 resend, send, receive라는 메소드를 가지고 있다.
 위에서는 receive 메소드를 사용했다.
-참고로, join()을 실행했을 시 Push 객체는 아래와 같이 생겼으며 join()을 실행한 후 반환받은 객체이다. 
+참고로, Push 객체는 아래와 같이 생겼으며 join()을 실행한 후 반환받은 객체이다. 
 
 ![image](https://user-images.githubusercontent.com/11948404/78507996-9e353480-77be-11ea-8248-575c4d421273.png)
 
