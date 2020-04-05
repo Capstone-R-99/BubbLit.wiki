@@ -26,7 +26,7 @@ let channel = socket.channel(channelName, {})
  이러한 방식으로 채널을 만들 수 있다. 채널을 생성할때 들어가는 파라미터는 3개인데,
 
 ```javascript
-Channel(topic: string, params: (Object | function), socket: Socket)
+channel(topic: string, params: (Object | function), socket: Socket)
 ```
 
 * topic: room:lobby 식으로 만들던 그 토픽이 맞다.
